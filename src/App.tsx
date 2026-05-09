@@ -32,7 +32,7 @@ function App() {
         <div className="icon">
           <FaFileDownload
             onClick={() =>
-              downloadFromUrl("/ploty_visualizacion.ipynb", "source.ipynb")
+              downloadFromUrl("/S12-P3-U4-AC-02.ipynb", "source.ipynb")
             }
           />
         </div>
