@@ -1,0 +1,62 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 23px;
+  padding: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.myHr {
+  background-color: white;
+  height: 1px;
+  width: 800px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.visualizeSource {
+  display: flex;
+  gap: 20px;
+  padding-top: 10px;
+}
+.container {
+  background-color: rgb(20, 20, 34);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icon {
+  cursor: pointer;
+}
+.secondaryHeader {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 28px;
+}
+.buttonsContainer {
+  margin-top: 5px;
+  margin-bottom: 15px;
+  display: flex;
+  gap: 20px;
+}
+.button {
+  border: none;
+  padding: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.selected {
+  background-color: white;
+  color: black;
+  cursor: default;
+}
+.notSelected {
+  background-color: rgb(38, 89, 216);
+  color: white;
+}
