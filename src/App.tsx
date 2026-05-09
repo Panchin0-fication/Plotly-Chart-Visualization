@@ -5,11 +5,21 @@ import { ScaterChart, LineChart, BarChart } from "./components/index";
 
 function App() {
   const [chart, setChart] = useState("scater");
+
+  function downloadFromUrl(url: string, filename: string) {
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = filename; // Sets the default name for the downloaded file
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
   return (
     <div className="container">
       <div className="header">
         <FaChartBar />
-        <h1>Welcome to Chart Visualizator</h1>
+        <h1>Welcome to Chart Visualization</h1>
         <FaChartPie />
       </div>
 
@@ -20,7 +30,11 @@ function App() {
       <div className="visualizeSource">
         <p>Download the original code</p>
         <div className="icon">
-          <FaFileDownload />
+          <FaFileDownload
+            onClick={() =>
+              downloadFromUrl("/ploty_visualizacion.ipynb", "source.ipynb")
+            }
+          />
         </div>
       </div>
       <div className="myHr"></div>
